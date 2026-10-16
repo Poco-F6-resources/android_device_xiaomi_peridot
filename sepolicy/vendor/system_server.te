@@ -24,3 +24,6 @@ allow system_server proc_modules:file getattr;
 allow system_server proc_kpageflags:file getattr;
 allow system_server proc_keys:file getattr;
 allow system_server proc_kpageflags:file getattr;
+
+# Media
+allow system_server vendor_mediacodec_xiaomi_service:service_manager find;

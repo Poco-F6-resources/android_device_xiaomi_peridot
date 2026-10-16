@@ -1,3 +1,5 @@
 allow mediacodec vendor_mistcdisplay_service:service_manager find;
 get_prop(mediacodec, vendor_displayfeature_prop)
 get_prop(mediacodec, zygote_config_prop)
+type vendor_mediacodec_xiaomi_service, service_manager_type;
+allow mediacodec vendor_mediacodec_xiaomi_service:service_manager { add find };

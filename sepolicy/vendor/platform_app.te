@@ -32,3 +32,6 @@ get_prop(platform_app, vendor_camera_p3enable_prop)
 # Allow platform apps to access camerapostproc services
 allow platform_app vendor_hal_camerapostproc_xiaomi_hwservice:hwservice_manager find;
 binder_call(platform_app, vendor_hal_camerapostproc_xiaomi)
+
+# Media
+allow platform_app vendor_mediacodec_xiaomi_service:service_manager find;
