@@ -16,6 +16,10 @@ dontaudit system_server hal_graphics_allocator_default_exec:file read;
 dontaudit system_server hal_graphics_composer_default_exec:file read;
 dontaudit system_server system_user_mode_emulation_prop:file read;
 
+# Zram mm_stat access for CachedAppOptimizer
+allow system_server sysfs_devices_block:dir search;
+allow system_server sysfs_devices_block:file { getattr open read };
+
 # Proc
 allow system_server proc:file getattr;
 allow system_server proc_iomem:file getattr;

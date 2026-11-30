@@ -81,6 +81,12 @@
 # Qspm
 /(vendor|system/vendor)/lib(64)?/vendor\.qti\.qspmhal@1\.0\.so    u:object_r:same_process_hal_file:s0
 
+# bsg
+/dev/0:0:0:2 u:object_r:vendor_bsg_device:s0
+
+# QRTR
+/vendor/bin/qrtr-lookup u:object_r:vendor_qti_init_shell_exec:s0
+
 # GNSS
 /(odm|vendor|vendor/odm|system/vendor/odm)/bin/hw/android\.hardware\.gnss.*-service-qti u:object_r:vendor_hal_gnss_qti_exec:s0
 /data/vendor/ins(/.*)? u:object_r:vendor_ins_vendor_data_file:s0

@@ -26,3 +26,5 @@ set_prop(vendor_init, vendor_fp_prop)
 set_prop(vendor_init, vendor_thermal_normal_prop)
 set_prop(vendor_init, vendor_fp_info_prop)
 set_prop(vendor_init, vendor_bt_stack_prop)
+allow init self:qipcrtr_socket { create getattr setopt write read };
+
