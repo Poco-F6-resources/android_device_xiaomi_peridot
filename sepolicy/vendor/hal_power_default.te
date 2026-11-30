@@ -121,13 +121,17 @@ allow hal_power_default sysfs_gpu:dir { search };
 allow hal_power_default fwk_stats_service:service_manager find;
 binder_call(hal_power_default, stats_service_server);
 
+# scsi
+allow hal_power_default vendor_sysfs_scsi_target:file rw_file_perms;
+allow hal_power_default proc_sched:file w_file_perms;
+
 # other rules
 allow hal_power_default platform_app:process { getsched setsched };
 allow hal_power_default priv_app:process { getsched setsched };
 allow hal_power_default priv_app_36:process { getsched setsched };
 allow hal_power_default mlstrustedsubject:process { getsched setsched };
-
-
+allow hal_power_default hal_graphics_composer_default:process setsched;
+allow hal_power_default system_server:process setsched;
 allow hal_power_default sysfs_devices_system_cpu:dir search;
 allow hal_power_default sysfs_devices_system_cpu:file rw_file_perms;
 allow hal_power_default sysfs_kgsl:file rw_file_perms;

@@ -12,6 +12,9 @@ type vendor_modem_data_file, data_file_type, file_type;
 type vendor_ins_vendor_data_file, data_file_type, file_type;
 type proc_walt, fs_type, proc_type;
 
+# Viper
+type viper_control_service, service_manager_type;
+
 # Perf
 type sysfs_msm_subsys, fs_type, sysfs_type;
 
