@@ -21,3 +21,6 @@ android.hardware.media.c2.IComponentStore/vendor0_software         u:object_r:ve
 
 # Virtual camera
 vendor.xiaomi.hardware.camera.synthetic.IVirtualCameraRegistrar/default    u:object_r:vendor_camera_synthetic_service:s0
+
+# Rkp
+vendor.yaap.duckrkp.IDuckRkp/default    u:object_r:hal_duck_rkp_service:s0
