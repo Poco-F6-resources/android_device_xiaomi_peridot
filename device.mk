@@ -227,16 +227,36 @@ PRODUCT_ENABLE_UFFD_GC := true
 # Optimize everything for preopt
 PRODUCT_DEX_PREOPT_DEFAULT_COMPILER_FILTER := speed-profile
 
-# Speed profile services and wifi-service to reduce RAM and storage
-PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed-profile
-
-# DexOpt Properties
 PRODUCT_SYSTEM_PROPERTIES += \
+    dalvik.vm.dex2oat64.enabled=true \
+    dalvik.vm.dex2oat-cpu-set=4,5,6,7 \
+    dalvik.vm.dex2oat-threads=4 \
+    dalvik.vm.image-dex2oat-cpu-set=4,5,6,7 \
+    dalvik.vm.image-dex2oat-threads=4 \
+    dalvik.vm.systemuicompilerfilter=speed \
     pm.dexopt.post-boot=speed-profile \
     pm.dexopt.first-boot=speed-profile \
     pm.dexopt.boot-after-ota=speed-profile \
     pm.dexopt.install=speed-profile \
-    pm.dexopt.bg-dexopt=speed-profile
+    pm.dexopt.bg-dexopt=speed-profile \
+    pm.dexopt.boot-after-mainline-update=speed-profile \
+    pm.dexopt.install-fast=speed-profile \
+    pm.dexopt.install-bulk=speed-profile \
+    pm.dexopt.install-bulk-secondary=speed-profile \
+    pm.dexopt.install-bulk-downgraded=speed-profile \
+    pm.dexopt.install-bulk-secondary-downgraded=speed-profile \
+    pm.dexopt.ab-ota=speed-profile \
+    pm.dexopt.inactive=verify \
+    pm.dexopt.cmdline=speed \
+    pm.dexopt.first-use=speed-profile \
+    pm.dexopt.secondary=speed-profile \
+    pm.dexopt.shared=speed
+
+$(call add-product-dex-preopt-module-config,services,--compiler-filter=speed)
+$(call add-product-dex-preopt-module-config,wifi-service,--compiler-filter=speed)
+
+# # Full speed for system server
+PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed
 
 # Use a profile based boot image for this device
 PRODUCT_USE_PROFILE_FOR_BOOT_IMAGE := true
@@ -435,9 +455,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     vendor.qti.qspa-service \
     qspa_vendor.rc
-
-# Speed profile services and wifi-service to reduce RAM and storage.
-PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed-profile
 
 # SKU
 PRODUCT_COPY_FILES += \
