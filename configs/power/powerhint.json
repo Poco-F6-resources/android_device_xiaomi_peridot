@@ -653,13 +653,13 @@
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 400,
-      "Value": "1708800"
+      "Value": "2073600"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigPlusClusterMinFreq",
       "Duration": 400,
-      "Value": "1651200"
+      "Value": "1900800"
     },
     {
       "PowerHint": "INTERACTION",
@@ -683,13 +683,13 @@
       "PowerHint": "INTERACTION",
       "Node": "CPUBWMinFreq",
       "Duration": 300,
-      "Value": "768000"
+      "Value": "1555000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "L3MinFreq",
       "Duration": 300,
-      "Value": "518400"
+      "Value": "806400"
     },
     { 
       "PowerHint": "EXPENSIVE_RENDERING",
@@ -713,7 +713,7 @@
       "PowerHint": "LAUNCH",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 1500,
-      "Value": "1593600"
+      "Value": "1708800"
     },
     {
       "PowerHint": "LAUNCH",
