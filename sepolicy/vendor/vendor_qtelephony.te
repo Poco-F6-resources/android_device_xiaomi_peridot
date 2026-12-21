@@ -1,0 +1,2 @@
+binder_call(vendor_qtelephony, vendor_diag-router)
+binder_call(vendor_diag-router, vendor_qtelephony)
