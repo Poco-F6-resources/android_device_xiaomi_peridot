@@ -4,6 +4,9 @@ ro.product.mod_device=peridot_global
 # QTI
 ro.vendor.qti.va_aosp.support=1
 
+# Camera
+vendor.camera.aux.packagelist=org.lineageos.aperture,com.android.camera,com.google.camera,com.snapchat.android
+
 # Media
 media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.media.recorder-max-base-layer-fps=60
