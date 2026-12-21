@@ -470,3 +470,9 @@ service vendor.qesdk-mgr /vendor/bin/qesdk-manager
 service vendor.qesdk-securitymgr /vendor/bin/qesdk-secmanager
     disabled
     override
+
+service vendor.keymint-strongbox /vendor/bin/hw/android.hardware.security.keymint3-service.strongbox.nxp
+    override
+    class early_hal
+    user vendor_nxp_strongbox
+    capabilities WAKE_ALARM
