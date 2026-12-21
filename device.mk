@@ -10,6 +10,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 # Project ID Quota
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
+# Parts
+$(call inherit-product, packages/apps/XiaomiParts/parts.mk)
+
 # MiuiCamera
 $(call inherit-product-if-exists, device/xiaomi/peridot-miuicamera/device.mk)
 
@@ -353,6 +356,10 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
+
+# Parts
+include packages/apps/XiaomiParts/parts.mk
+TARGET_USE_THERMALPROFILES := true
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
