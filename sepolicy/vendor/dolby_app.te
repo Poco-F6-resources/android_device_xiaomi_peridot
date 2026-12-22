@@ -1,0 +1,4 @@
+typeattribute platform_app_36 hal_dms_client;
+typeattribute priv_app_36 hal_dms_client;
+typeattribute platform_app_36 hal_aidl_dms_client;
+typeattribute priv_app_36 hal_aidl_dms_client;

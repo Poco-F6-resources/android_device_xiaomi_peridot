@@ -239,6 +239,10 @@ PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed
 PRODUCT_USE_PROFILE_FOR_BOOT_IMAGE := true
 PRODUCT_DEX_PREOPT_BOOT_IMAGE_PROFILE_LOCATION := frameworks/base/boot/boot-image-profile.txt
 
+# Dolby
+TARGET_SUPPORTS_DOVI := true
+$(call inherit-product, vendor/dolby/dolby-setup.mk)
+
 # Dex
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     Launcher3QuickStep \

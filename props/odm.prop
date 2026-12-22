@@ -20,6 +20,8 @@ vendor.audio.rt.mode.onlyfast=false
 vendor.audio.rt.mode=19
 vendor.audio.ultrasound.stoplatency=60
 vendor.audio.ultrasound.usync=100
+vendor.audio.dolby.control.support=true
+ro.vendor.display.dolbyvision.support=true
 
 # Camera
 ro.camerax.extensions.enabled=false
@@ -61,6 +63,8 @@ vendor.display.support_function_timer=1
 # Media
 ro.odm.build.media_performance_class=0
 ro.vendor.media_performance_class=0
+debug.config.media.video.dolby_capture_supports=false
+debug.config.media.video.dolby_vision_suports=true
 
 # Radio
 ro.telephony.default_network=33,33
