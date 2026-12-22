@@ -85,7 +85,7 @@ git clone -b 17 --depth 1 https://github.com/Poco-F6-resources/android_device_xi
 
 # Keys
 info "Cloning your keys inf-keys"
-git clone -b los git@github.com:Krtonia/keys.git vendor/lineage-priv || fatal "Keys clone failed!"
+git clone -b los git@github.com:Krtonia/keys.git vendor/evolution-priv || fatal "Keys clone failed!"
 success "All resources cloned successfully!"
 
 return 0
