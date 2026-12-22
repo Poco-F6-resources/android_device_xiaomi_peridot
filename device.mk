@@ -10,6 +10,11 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 # Project ID Quota
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
+# GameBar Performance Overlay
+ifeq ($(GAMEBAR),true)
+    $(call inherit-product, packages/apps/GameBar/gamebar.mk)
+endif
+
 # Parts
 $(call inherit-product, packages/apps/XiaomiParts/parts.mk)
 
