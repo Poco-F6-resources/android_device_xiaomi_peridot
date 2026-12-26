@@ -75,6 +75,10 @@ warn "Cleaning packages/apps/NotGameTurbo"
 rm -rf packages/apps/NotGameTurbo
 git clone -b seventeen https://github.com/Poco-F6-resources/android_packages_apps_NotGameTurbo.git packages/apps/NotGameTurbo || fatal "NotGameTurbo clone failed!"
 
+# Revanced
+info "Cloning Revanced"
+git clone -b 17.2 git@github.com:Poco-F6-resources/vendor_revanced.git vendor/revanced || fatal "Revanced clone failed!"
+
 # Mi Cam
 info "Cloning Leica Mi Cam"
 info "Cloning Miuicamera vendor"
