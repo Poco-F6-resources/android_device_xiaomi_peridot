@@ -417,12 +417,6 @@ on property:sys.boot_completed=1
     write /proc/sys/net/ipv4/tcp_wmem 4096 65536 16777216
     write /proc/sys/net/core/netdev_max_backlog 5000
 
-    # Bypass charging nodes toggleable
-    chown system system /sys/class/qcom-battery/bypass_charging_enable
-    chmod 0664 /sys/class/qcom-battery/bypass_charging_enable
-    chown system system /sys/class/qcom-battery/bypass_charging_mode
-    chmod 0664 /sys/class/qcom-battery/bypass_charging_mode
-
     # Enable PowerHAL hint processing
 on property:sys.boot_completed=1 && property:vendor.post_boot.parsed=1
     setprop vendor.powerhal.init 1
