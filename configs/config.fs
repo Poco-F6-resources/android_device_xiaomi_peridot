@@ -46,6 +46,12 @@ value:2915
 [AID_VENDOR_THALES_WEAVER]
 value:2916
 
+[vendor/bin/hw/android.hardware.weaver2-service.nxp]
+mode: 0755
+user: AID_VENDOR_NXP_WEAVER
+group: AID_SYSTEM
+caps: SYS_ADMIN SYS_NICE WAKE_ALARM
+
 [vendor/bin/hw/android.hardware.security.keymint-service.strongbox-thales]
 mode: 0755
 user: AID_VENDOR_THALES_STRONGBOX
