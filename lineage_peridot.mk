@@ -27,7 +27,7 @@ TARGET_PROVIDES_WFD := true
 
 # gapps
 WITH_GMS := true
-TARGET_USES_PICO_GAPPS := true
+TARGET_USES_MINI_GAPPS := true
 
 # Device-Flags
 PRODUCT_NAME := lineage_peridot
