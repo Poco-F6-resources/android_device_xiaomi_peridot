@@ -29,7 +29,7 @@ info "Cloning All resources"
 
 # Vendor
 info "Cloning vendor tree"
-git clone -b 17 --depth 1 https://github.com/Poco-F6-resources/android_vendor_xiaomi_peridot.git vendor/xiaomi/peridot || fatal "Vendor tree clone failed!"
+git clone -b qpr2 --depth 1 https://github.com/Poco-F6-resources/android_vendor_xiaomi_peridot.git vendor/xiaomi/peridot || fatal "Vendor tree clone failed!"
 
 # Kernel sources
 info "Cloning Kernel sources"
@@ -84,8 +84,8 @@ info "Cloning Miuicamera device"
 git clone -b 17 --depth 1 https://github.com/Poco-F6-resources/android_device_xiaomi_peridot-miuicamera.git device/xiaomi/peridot-miuicamera || fatal "Device miuicamera clone failed!"
 
 # Keys
-info "Cloning your keys inf-keys"
-git clone -b los git@github.com:Krtonia/keys.git vendor/evolution-priv || fatal "Keys clone failed!"
+info "Cloning your keys"
+git clone -b los git@github.com:Krtonia/keys.git vendor/lineage-priv || fatal "Keys clone failed!"
 success "All resources cloned successfully!"
 
 return 0

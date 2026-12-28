@@ -8,25 +8,27 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit some common Evolution-X stuff.
+# Inherit some common RisingOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from peridot device
 $(call inherit-product, device/xiaomi/peridot/device.mk)
 
-# Evolution-X Flags
+# RisingOS Flags
 TARGET_BOOT_ANIMATION_RES := 1080
+RISING_BATTERY_CAPACITY := 5000
+RISING_MAINTAINER="Shikhar"
+RISING_CHIPSET := Snapdragon® 8s Gen 3
 TARGET_ENABLE_BLUR := true
-EXTRA_UDFPS_ICONS := true
-TARGET_HAS_UDFPS := true
-SURFACE_FLINGER_BOOST := true
-EVO_BUILD_TYPE := Unofficial
 TARGET_EXCLUDES_AUDIOFX := true
-GAMEBAR := false
+SURFACE_FLINGER_BOOST := true
+GAMEBAR := true
 
 # gapps
 WITH_GMS := true
+TARGET_USES_PICO_GAPPS := true
 
+# Device-Flags
 PRODUCT_NAME := lineage_peridot
 PRODUCT_DEVICE := peridot
 PRODUCT_MANUFACTURER := Xiaomi
