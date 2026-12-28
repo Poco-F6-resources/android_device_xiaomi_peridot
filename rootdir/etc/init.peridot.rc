@@ -259,7 +259,6 @@ on property:vendor.post_boot.parsed=1
     write /dev/cpuset/restricted/cpus 0-3
     write /dev/cpuset/foreground_window/cpus 0-6
     write /dev/cpuset/foreground/cpus 0-6
-    write /dev/cpuset/system-background/cpus 0-3
     write /dev/cpuset/top-app/cpus 0-7
 
     # IRQ Tuning
@@ -275,16 +274,17 @@ on property:vendor.post_boot.parsed=1
     write /dev/cpuctl/system-background/cpu.uclamp.max 50
     write /dev/cpuctl/dex2oat/cpu.uclamp.max 70
 
-    # cpu.shares: explicit tiers (top-app > foreground/system > nnapi > sys-bg > bg > dex2oat)
-    write /dev/cpuctl/top-app/cpu.shares 4096
-    write /dev/cpuctl/rt/cpu.shares 4096
-    write /dev/cpuctl/foreground/cpu.shares 3072
-    write /dev/cpuctl/system/cpu.shares 3072
-    write /dev/cpuctl/camera-daemon/cpu.shares 3072
-    write /dev/cpuctl/nnapi-hal/cpu.shares 2048
-    write /dev/cpuctl/system-background/cpu.shares 768
-    write /dev/cpuctl/background/cpu.shares 512
-    write /dev/cpuctl/dex2oat/cpu.shares 256
+    # Setup cpu.shares to throttle background groups (bg ~ 5% sysbg ~ 5% dex2oat ~2.5%)
+    write /dev/cpuctl/background/cpu.shares 1024
+    write /dev/cpuctl/system-background/cpu.shares 1024
+    write /dev/cpuctl/dex2oat/cpu.shares 512
+    write /dev/cpuctl/system/cpu.shares 20480
+    # We only have system and background groups holding tasks and the groups below are empty
+    write /dev/cpuctl/camera-daemon/cpu.shares 20480
+    write /dev/cpuctl/foreground/cpu.shares 20480
+    write /dev/cpuctl/nnapi-hal/cpu.shares 20480
+    write /dev/cpuctl/rt/cpu.shares 20480
+    write /dev/cpuctl/top-app/cpu.shares 20480
 
     # CPUSets
     setprop dalvik.vm.dex2oat-cpu-set 0,1,2,3,4,5,6
