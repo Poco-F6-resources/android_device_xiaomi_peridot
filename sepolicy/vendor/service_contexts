@@ -25,4 +25,4 @@ vendor.xiaomi.hardware.mediaeventgatherservice.IMediaGather/default u:object_r:v
 vendor.xiaomi.hardware.camera.synthetic.IVirtualCameraRegistrar/default    u:object_r:vendor_camera_synthetic_service:s0
 
 # Rkp
-vendor.evo.duckrkp.IDuckRkp/default    u:object_r:hal_duck_rkp_service:s0
+vendor.synk.duckrkp.IDuckRkp/default    u:object_r:hal_duck_rkp_service:s0
