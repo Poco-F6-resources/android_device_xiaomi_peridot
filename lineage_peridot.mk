@@ -22,7 +22,8 @@ TARGET_HAS_UDFPS := true
 SURFACE_FLINGER_BOOST := true
 EVO_BUILD_TYPE := Unofficial
 TARGET_EXCLUDES_AUDIOFX := true
-GAMEBAR := false
+GAMEBAR := true
+TARGET_PROVIDES_WFD := true
 
 # gapps
 WITH_GMS := true
